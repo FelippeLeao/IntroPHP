@@ -28,13 +28,13 @@
 
         <p>Exemplo de PHP Client Side</p>
         <?php
-        echo "<h1>Olá mundo do PHP!</h1>";
+        echo "<h1>Olá mundo do PHP!!!</h1>";
         echo "<p>Este parágrafo foi renderizado usando PHP!</p>";
         echo "<br>";
         ?>
         <form action="includes/formhandler.php" method="post">
             <label for="nome">Nome:</label>
-            <br>
+
             <input required type="text" name="nome" placeholder="nome...">
             <br>
             <br>
@@ -49,6 +49,7 @@
                 <option value="none">Gato</option>
                 <option value="none">Pássaro</option>
             </select>
+            <br>
             <br>
             <br>
             <br>
