@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" 
+    integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" 
+    crossorigin="anonymous"></script>
+
+    <script>
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#teste").load("data.txt");
+
+                //$("#teste").load("data.txt",Data_Included,CallBack);
+
+                // $("#teste").load("data.txt", {
+                //     Nome: "Felippe", 
+                //     Sobrenome: "Leão"
+                // }, function(){
+                //     alert("Oi meu chapa!");
+                // });
+            })
+
+        });
+    </script>
+</head>
+<body>
+    <div id="teste">
+        <p>Este é o primeiro conteúdo!</p>
+    </div>
+    <button id="btn">Clique para testar o AJAX!</button>
+</body>
+</html>
