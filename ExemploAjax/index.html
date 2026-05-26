@@ -10,16 +10,16 @@
     <script>
         $(document).ready(function(){
             $("#btn").click(function(){
-                $("#teste").load("data.txt");
+                // $("#teste").load("data.txt");
 
-                //$("#teste").load("data.txt",Data_Included,CallBack);
+                //$("#teste").load(URL,Data_Included,CallBack);
 
-                // $("#teste").load("data.txt", {
-                //     Nome: "Felippe", 
-                //     Sobrenome: "Leão"
-                // }, function(){
-                //     alert("Oi meu chapa!");
-                // });
+                $("#teste").load("data.txt", {
+                    Nome: "Felippe", 
+                    Sobrenome: "Leão"
+                }, function(){
+                    alert("Oi meu chapa!");
+                });
             })
 
         });
